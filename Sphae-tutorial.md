@@ -2,14 +2,11 @@
 # Sphae Usage Guide
 
 ## Username Personalisation
-- `[tara0000@hpc-head01 ~]` is a placeholder for the username. Replace `tara0000` with your personalised username.
+- `[your_username@hpc-head01 ~]` is a placeholder for the username. Replace `your_username` with your personalised username.
 
 ## Common Bash Commands Used
 - List files in the current directory
-`(sphae) [your_username@hpc-head01 ~]$ ls`
-
-- Cancel a running command
-`(sphae) [your_username@hpc-head01 RESULTS]$`
+`(sphae) [your_username@hpc-head01 ~]$ ls```
 
 - Concatenate and display the content of a file
 `(sphae) [your_username@hpc-head01 sphae]$ cat [file_name]`
@@ -26,10 +23,10 @@
 ## How to Run Sphae
 - Log onto the Deepthough HPC
 `your_username@Your_Computer ~ % ssh your_email_with_access_to_hpc`
-`(your_username@********.*****.**.**) Password: Your personal password`
+`(your_username@deepthought) Password: Your personal password`
 
 - Activate the Sphae Environment
-(base) [your_username@hpc-head01 ~]$ conda activate sphae
+`(base) [your_username@hpc-head01 ~]$ conda activate sphae`
 
 - Update the Sphae Program
 `(sphae) [your_username@hpc-head01 ~]$ pip install --upgrade sphae`
@@ -60,9 +57,8 @@
 `#sphae run --input tests/data/nanopore-subset --sequencing longread --threads 64 -k --no_medaka `
 `#sphae annotate --genome tests/data/genome --threads 64`
 
-- Save and exit the editor
 - Save the file: control + x
-- Confirm save y or n
+- Confirm save: yes or no
 - Name the file (e.g. sphae.sh) and remember this name for future use
 
 ## Open and Edit the Saved Script
@@ -89,13 +85,15 @@
 `#sphae run --input tests/data/nanopore-subset --sequencing longread --threads 64 -k --no_medaka `
 `#sphae annotate --genome tests/data/genome --threads 64`
 
-- Save and exit the editor
 - Save the file: control + x
-- Confirm save y or n
-- Name the file (e.g. sphae.sh)(keep the file name the same).
+- Confirm save: yes or no
+- Name the file (e.g. sphae.sh)
 
 ## Submit the Job
 `(sphae) [your_username@hpc-head01 sphae]$ sbatch sphae.sh`
+
+## Check Job Queue
+`(sphae) [your_username@hpc-head01 sphae]$ squeue`
 
 ## For Nanopore Reads 
 `#!/bin/bash`
@@ -117,13 +115,15 @@
 `#sphae run --input tests/data/nanopore-subset --sequencing longread --threads 64 -k --no_medaka `
 `#sphae annotate --genome tests/data/genome --threads 64`
 
-- Save and exit the editor
 - Save the file: control + x
-- Confirm save y or n
-- Name the file (e.g. sphae.sh)(keep the file name the same).
+- Confirm save: yes or no
+- Name the file (e.g. sphae.sh)
 
 ## Submit the Job
 `(sphae) [your_username@hpc-head01 sphae]$ sbatch sphae.sh`
+
+## Check Job Queue
+`(sphae) [your_username@hpc-head01 sphae]$ squeue`
 
 ## For Newer ONT Sequencing
 `#!/bin/bash`
@@ -145,15 +145,17 @@
 `sphae run --input tests/data/nanopore-subset --sequencing longread --threads 64 -k --no_medaka `
 `#sphae annotate --genome tests/data/genome --threads 64`
 
-- Save and exit the editor
 - Save the file: control + x
-- Confirm save y or n
-- Name the file (e.g. sphae.sh)(keep the file name the same).
+- Confirm save: yes or no
+- Name the file (e.g. sphae.sh)
 
 ## Submit the Job
 `(sphae) [your_username@hpc-head01 sphae]$ sbatch sphae.sh`
 
-## Run Genome Annotation for Already Assembled Genomes - Follow similar steps as above by uncommenting the appropriate line for genome annotation.
+## Check Job Queue
+`(sphae) [your_username@hpc-head01 sphae]$ squeue`
+
+## Run Genome Annotation for Already Assembled Genomes
 `#!/bin/bash`
 
 `#SBATCH --job-name=sphae-medaka`
@@ -173,31 +175,32 @@
 `#sphae run --input tests/data/nanopore-subset --sequencing longread --threads 64 -k --no_medaka `
 `sphae annotate --genome tests/data/genome --threads 64`
 
-- Save and exit the editor
 - Save the file: control + x
-- Confirm save y or n
-- Name the file (e.g. sphae.sh)(keep the file name the same).
+- Confirm save yes or no
+- Name the file (e.g. sphae.sh)
 
 ## Submit the Job
 `(sphae) [your_username@hpc-head01 sphae]$ sbatch sphae.sh`
 
+## Check Job Queue
+`(sphae) [your_username@hpc-head01 sphae]$ squeue`
+
 ## Navigating and Viewing Files in the ‘sphae.out/RESULTS’ Directory
-## Display the Names of Files and Directories
+- Display the Names of Files and Directories
 `(sphae) [your_username@hpc-head01 sphae]$ ls`
 
-## List files in the ‘RESULTS’ Directory
+- List files in the ‘RESULTS’ Directory
 `(sphae) [your_username@hpc-head01 sphae]$ cd sphae.out`
-`(sphae) [your_username@hpc-head01 sphae.out]$ ls`
+`(sphae) [your_username@hpc-head01 sphae]$ ls`
 `(sphae) [your_username@hpc-head01 sphae]$ cd sphae.out/RESULTS`
-`(sphae) [your_username@hpc-head01 RESULTS]$ ls`
+`(sphae) [your_username@hpc-head01 sphae]$ ls`
 
-## Open and View the ’nanoreads-sr’ File in the ‘sphae.out/RESULTS’ Directory
+- Open and View the ’nanoreads-sr’ File in the ‘sphae.out/RESULTS’ Directory
 `(sphae) [your_username@hpc-head01 RESULTS]$ cd nanoreads-sr`
 `(sphae) [your_username@hpc-head01 nanoreads-sr]$ ls`
 
-## Open and View the Content of the nanoreads_summary.txt File
+- Open and View the Content of the nanoreads_summary.txt File
 `(sphae) [your_username@hpc-head01 nanoreads-sr]$ less nanoreads_summary.txt`
-- To exit from this screen, press Q.
 
-## View Content of nanoreads_1_summary.functions File
+- View Content of nanoreads_1_summary.functions File
 `(sphae) [your_username@hpc-head01 nanoreads-sr]$ less nanoreads_1_summary.functions `
