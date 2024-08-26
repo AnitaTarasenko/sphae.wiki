@@ -4,27 +4,27 @@
 ## Username Personalisation
 - `[tara0000@hpc-head01 ~]` is a placeholder for the username. Replace `tara0000` with your personalised username.
 
-## Common Commands Used
-### List files in the current directory
-(sphae) [your_username@hpc-head01 ~]$ ls
+## Common Bash Commands Used
+- List files in the current directory
+`(sphae) [your_username@hpc-head01 ~]$ ls`
 
-##Cancel a running command
-(sphae) [your_username@hpc-head01 RESULTS]$ ^C
+- Cancel a running command
+`(sphae) [your_username@hpc-head01 RESULTS]$`
 
-##Concatenate and display the conent of a file
+## Concatenate and display the conent of a file
 (sphae) [your_username@hpc-head01 sphae]$ cat [file_name]
 
-##View the content of a file one page at a time
+## View the content of a file one page at a time
 (sphae) [your_username@hpc-head01 sphae]$ less [file_name]
 
-##Change to a directory
+## Change to a directory
 (sphae) [your_username@hpc-head01 sphae]$ cd [directory_name]
 
-##Go up one level in the directory structure
+## Go up one level in the directory structure
 (sphae) [your_username@hpc-head01 sphae]$ cd ..
 
-##How to Run Sphae
-##Log onto the Deepthough HPC
+## How to Run Sphae
+## Log onto the Deepthough HPC
 your_username@Your_Computer ~ % ssh your_email_with_access_to_hpc
 (your_username@********.*****.**.**) Password: Your personal password
 
